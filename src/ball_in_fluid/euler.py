@@ -4,7 +4,7 @@ from typing import Callable, Tuple
 f = lambda t,s: s
 
 def eulersMethod(
-    f: Callable[float, float], 
+    f: Callable[float, float],
     h: float,
     s0: float
     ) -> Tuple[np.array[float], np.array[float]]:
@@ -17,4 +17,3 @@ def eulersMethod(
         s[i+1] = s[i] + h*f(t[i],s[i])
         
     return (t, s)
-    
