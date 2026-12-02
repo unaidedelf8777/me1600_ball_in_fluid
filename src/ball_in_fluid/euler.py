@@ -1,5 +1,6 @@
 import numpy as np
 from typing import Callable, Tuple
+import const
 
 f = lambda t,s: s
 
@@ -15,5 +16,5 @@ def eulersMethod(
     
     for i in range(0, len(t) - 1):
         s[i+1] = s[i] + h*f(t[i],s[i])
-        
+    
     return (t, s)
